@@ -1,4 +1,4 @@
-This is the pin information which can also be found at [this header file](https://github.com/UMKCRobotics/2014-2015-Fresh-Team/blob/master/src/Pins.h).
+This is the pin information which can also be found at [Pins.h](https://github.com/UMKCRobotics/2014-2015-Fresh-Team/blob/master/src/Pins.h).
 
 ## Motor Pins
 * Enables
