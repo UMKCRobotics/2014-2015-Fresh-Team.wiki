@@ -4,6 +4,6 @@ Commandqueue Documentation -> I will add commands and the required argument synt
 * `MOVE`
 Required Arguments in string: Direction Orientation  
 acceptable Direction arguments: `NORTH` `SOUTH` `EAST` `WEST`  
-acceptable Orientation arguments: `NORTH` `SOUTH` `EAST` `WEST`
+acceptable Orientation arguments: `NORTH` `SOUTH` `EAST` `WEST`  
 example: `CommandQueue::sendNewCommand(3, "MOVE", "NORTH EAST");` 
 
