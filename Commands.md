@@ -16,3 +16,11 @@ acceptable Round arguments: `1` `2` `3`
 example: `CommandQueue::sendNewCommand(1, "CHANGEROUND", "2");`
 
 Calls `changeround(round)` which sets the round for loading the path or determining the behavior of the robot.
+
+* `REPORTMOVE`
+Required arguments in string: position direction
+Acceptable position arguments: integer 1-47
+Acceptable direction argument: NORTH SOUTH EAST WEST (change to front, left, right, back?)
+example: `CommandQueue::sendNewCommand(1, "REPORTMOVE", "24 NORTH")
+
+Calls change position(position) and addMove(direction) to update robot positional information.
